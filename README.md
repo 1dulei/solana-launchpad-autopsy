@@ -2,6 +2,7 @@
 
 **An Empirical 24h / 7d / 30d Token Survival, Mortality & Whale Concentration Study Across Solana Launchpads**
 
+- **Live Demo**: https://solana-launchpad-autopsy.vercel.app
 - **GitHub Repository**: https://github.com/1dulei/solana-launchpad-autopsy
 - **Data Attribution**: Cohort screening, Top-10 holder snapshots, and 30-day lifecycle OHLCV powered by [CoinGecko API](https://www.coingecko.com/en/api)
 
